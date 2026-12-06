@@ -35,4 +35,5 @@ This page provides documents that regulate collaboration within the NPs4NPs init
 
 | Name                                              | Description                | License | Zenodo Badge |
 |---------------------------------------------------|----------------------------|--------|--------------|
-| [protocols](https://github.com/nps4nps/protocols) | Wet- and dry-lab protocols | MIT    | TBA          |
+| [protocols](https://github.com/nps4nps/protocols) | Wet- and dry-lab protocols | MIT    | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22941589.svg)](https://doi.org/10.5281/zenodo.22941589)|
+| [web-app](https://github.com/nps4nps/nps4nps_web) | Project web application source code | MIT    | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23509989.svg)](https://doi.org/10.5281/zenodo.23509989) |
