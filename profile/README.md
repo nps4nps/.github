@@ -29,7 +29,7 @@ For this, we are building resources to allow discussions within the community ho
 
 This page provides documents that regulate collaboration within the NPs4NPs initiative and apply to all governed repositories. 
 
-- [📜Code of Conduct:](https://github.com/nps4nps/.github/blob/main/CODE_OF_CONDUCT.md)
+- [📜Code of Conduct:](https://github.com/nps4nps/.github/blob/main/CODE_OF_CONDUCT.md): our code of conduct.
 - [🏛Governance](https://github.com/nps4nps/.github/blob/main/CODE_OF_CONDUCT.md): description of governance, roles, responsibilities, and attribution
 - [👥Discussion](https://github.com/orgs/nps4nps/discussions): a discussion board for interaction with the project.
 
