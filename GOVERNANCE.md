@@ -7,11 +7,11 @@ This document is inspired by the [Bioregistry Governance model](https://github.c
 
 ## Governing Body
 
-The NPs4NPs Governing Body oversees the maintenance and development of the nanopublication templates of the NPs4NPs initiative as well as related infrastructure. 
+The NPs4NPs Steering Committee (from here, Governing Body) oversees the maintenance and development of the nanopublication templates of the NPs4NPs initiative as well as related infrastructure. 
 
 Its key responsibilities include:
 
-- Managing the nanopublication templates.
+- Maintaining the nanopublication templates.
 - Reviewing [proposals](https://github.com/orgs/nps4nps/discussions/1) for new nanopublication templates or changes to existing ones.
 - Maintaining the availability and functionality of the web portal.
 - Reviewing and approving proposed changes to the [nanopublication templates](https://github.com/orgs/nps4nps/discussions/6) by majority vote.
@@ -38,6 +38,7 @@ New members of the NPs4NPs Governing Body will:
 
 #### Members
 
+- Pierre-Marie Allard (@oolonek, https://orcid.org/0000-0003-3389-2191)
 - Stanislava Bezdíček Kralova (@kralovaresearch, https://orcid.org/0000-0003-3384-5328)
 - Luděk Sehnal (@cyanoluu, https://orcid.org/0000-0002-8038-3317)
 - Mitja M. Zdouc (@mmzdouc, https://orcid.org/0000-0001-6534-6609)
