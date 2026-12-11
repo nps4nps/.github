@@ -40,6 +40,7 @@ New members of the NPs4NPs Governing Body will:
 
 - Pierre-Marie Allard (@oolonek, https://orcid.org/0000-0003-3389-2191)
 - Stanislava Bezdíček Kralova (@kralovaresearch, https://orcid.org/0000-0003-3384-5328)
+- Marnix H. Medema (@marnixmedema, https://orcid.org/0000-0002-2191-2821)
 - Luděk Sehnal (@cyanoluu, https://orcid.org/0000-0002-8038-3317)
 - Mitja M. Zdouc (@mmzdouc, https://orcid.org/0000-0001-6534-6609)
 
